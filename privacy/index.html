@@ -24,12 +24,12 @@
         <span class="eyebrow">Legal</span>
         <h1>Privacy Policy</h1>
         <p>Gratuvia is local-first. Its main work and earnings record can stay on your device, while an optional account can add encrypted sync and recovery across devices. This policy explains what stays local, what can leave the device, and what Prokvik LLC or its service providers receive.</p>
-        <div class="meta-row"><span>Effective: September 16, 2026</span><span>Last updated: September 16, 2026</span></div>
+        <div class="meta-row"><span>Effective: December 3, 2026</span><span>Last updated: December 3, 2026</span></div>
       </div>
     </section>
 
     <article class="page-shell legal-document">
-      <div class="notice"><strong>Short version:</strong> Gratuvia stores core earnings records and original tip-slip and paystub images on the device. OCR runs on the phone in the current Android build. Accounts and cloud sync are optional. When sync is enabled, Gratuvia encrypts the synced records and original images on the device before upload. Prokvik does not sell personal information, and the current app does not contain behavioral advertising SDKs.</div>
+      <div class="notice"><strong>Short version:</strong> Gratuvia stores core earnings records and original tip-slip and paystub images on the device. OCR runs on the phone in the current Android build. Accounts and cloud sync are optional. When sync is enabled, Gratuvia encrypts the synced records and original images on the device before upload. Optional features you turn on, such as Google Vision rescue, crash diagnostics, and blank tip-slip submission, send only the data described below. Gratuvia Pro purchases are processed by Google Play or the Apple App Store and confirmed through RevenueCat. Prokvik never receives your card or bank details. Prokvik does not sell personal information, and the current app does not contain behavioral advertising SDKs.</div>
 
       <section>
         <h2>1. Company</h2>
@@ -47,6 +47,8 @@
         <h2>3. OCR and original images</h2>
         <p>The Android build processes supported tip slips and paystubs with OCR that runs on the phone. The app can create temporary crops or working images for recognition. It keeps the original selected or captured image as a separate private record.</p>
         <p>OCR does not become a trusted earnings or payroll entry by itself. You review the result before saving it. If the local OCR engine is unavailable, the core OCR path does not silently send the image to a cloud OCR service.</p>
+        <p><strong>Google Vision rescue (optional, off by default).</strong> If you sign in to a Gratuvia account and turn on Google Vision rescue in <strong>Settings → Tips &amp; OCR</strong>, a tip scan that local OCR cannot resolve sends a temporary resized copy of that slip through Gratuvia's authenticated cloud function to Google Cloud Vision, which returns recognized text. Gratuvia's cloud function does not save the image. Google processes it under the Google Cloud terms. You can turn this setting off at any time.</p>
+        <p><strong>Blank tip-slip submission (optional).</strong> If on-device OCR cannot read a slip layout, the app can ask whether you want to send a blank, unused copy of that form. Nothing is sent unless you choose to send it and approve the consent prompt. The image, its file type and size, the original file name, and any OCR error message are stored privately and used only to test and improve recognition of that form. Please do not submit a completed slip that contains personal information.</p>
       </section>
 
       <section>
@@ -86,6 +88,15 @@
         <h3>Encrypted sync service data</h3>
         <p>If you enable sync, the service receives the encrypted sync payload and encrypted media objects plus operational metadata such as the account identifier, app-generated device identifier, revision values, object names or hashes, timestamps, and integrity-related metadata needed to store, retrieve, and reconcile the encrypted data.</p>
 
+        <h3>Subscriptions and purchases</h3>
+        <p>Gratuvia Pro is sold through Google Play or the Apple App Store. The store processes payment, and Prokvik never receives your card or bank details. To confirm, restore, and expire subscriptions, Gratuvia uses RevenueCat as a service provider. RevenueCat receives purchase records from the store, such as the product, transaction identifiers, purchase and expiration dates, and subscription status, together with an app user ID. For a guest, that ID is random. If you are signed in to a Gratuvia account, it is your account's user ID. It is never your email address and never your earnings records. Subscription status is not stored in your financial records or backups.</p>
+
+        <h3>Optional crash diagnostics</h3>
+        <p>If you turn on diagnostics sharing in <strong>Settings → Privacy, Backup &amp; Export → Your records → Crash &amp; error diagnostics</strong>, Gratuvia sends reports about errors that happen after you opt in. A report contains the app version and build, the operating system and version, the device model and manufacturer, the app screen or step, the time, an error code, and a shortened error description and stack trace with personal and financial text removed. You can turn this off at any time.</p>
+
+        <h3>Google Vision rescue and blank-slip submissions</h3>
+        <p>If you use these optional features, Prokvik receives the image and related details described in section 3.</p>
+
         <h3>Support email</h3>
         <p>If you contact support, Prokvik receives what you send. That can include your email address, message, screenshots, attachments, and diagnostic details.</p>
 
@@ -101,20 +112,21 @@
 
       <section>
         <h2>10. How Prokvik uses received data</h2>
-        <p>Prokvik uses account, support, sync-service metadata, and website data to provide the requested service, authenticate accounts, operate encrypted sync, answer support requests, investigate bugs, protect the service, prevent abuse, respond to legal requests, and enforce the Terms of Service. Information you send as product feedback can also be used to fix or improve the feature you reported.</p>
+        <p>Prokvik uses account, purchase, support, diagnostics, sync-service metadata, and website data to provide the requested service, authenticate accounts, confirm and restore subscriptions, operate encrypted sync, fix crashes, improve OCR for submitted forms, answer support requests, investigate bugs, protect the service, prevent abuse, respond to legal requests, and enforce the Terms of Service. Information you send as product feedback can also be used to fix or improve the feature you reported.</p>
       </section>
 
       <section>
         <h2>11. Sale, advertising, service providers, and disclosure</h2>
         <p><strong>Prokvik does not sell personal information.</strong> The current Gratuvia app does not include third-party behavioral advertising SDKs.</p>
-        <p>Prokvik uses service providers, including infrastructure and authentication providers, to operate features on Prokvik's behalf. Prokvik can also disclose information it actually holds when required by valid legal process, to protect rights or safety, or as part of a merger, acquisition, or sale of the Gratuvia business subject to applicable law.</p>
+        <p>Prokvik uses service providers to operate features on Prokvik's behalf: Supabase (accounts, encrypted sync, diagnostics, and submitted images), RevenueCat (subscription verification), Google Cloud Vision (only when Google Vision rescue is on), Google Play and the Apple App Store (payments), and website hosting providers. Prokvik can also disclose information it actually holds when required by valid legal process, to protect rights or safety, or as part of a merger, acquisition, or sale of the Gratuvia business subject to applicable law.</p>
       </section>
 
       <section>
         <h2>12. Retention and deletion</h2>
         <p>Local records stay on the device until you delete them, reset the related app data, or remove the app, subject to the device's own backup behavior. An exported backup stays wherever you saved it until you delete it there.</p>
-        <p>If you created a Gratuvia account, you can permanently delete the account and its associated encrypted cloud sync data from <strong>Settings → Privacy &amp; export → Account &amp; sync</strong>. You can also find account-deletion instructions at <a class="text-link" href="/delete-account/">gratuvia.app/delete-account/</a>.</p>
+        <p>If you created a Gratuvia account, you can permanently delete the account and its associated encrypted cloud sync data from <strong>Settings → Account &amp; Sync → Gratuvia account</strong>. You can also find account-deletion instructions at <a class="text-link" href="/delete-account/">gratuvia.app/delete-account/</a>.</p>
         <p>Deleting the cloud account does not remotely erase copies that exist only on your devices or in backup files you saved yourself. Those copies must be deleted from the device or storage location where they remain.</p>
+        <p>Crash reports and submitted blank-slip images are kept only as long as reasonably needed to fix the reported problem or test recognition of that form. You can ask Prokvik to delete them at admin@prokvik.com. Purchase records are kept by the app store and RevenueCat as needed for billing, refunds, tax, and fraud prevention.</p>
         <p>Prokvik can retain support messages, website security records, and records that must be retained for legal, fraud-prevention, dispute, tax, payment-provider, or compliance reasons for as long as reasonably necessary for those purposes.</p>
       </section>
 
